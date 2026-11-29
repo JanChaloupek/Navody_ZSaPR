@@ -87,6 +87,8 @@ Postupujte podle jednotlivých kapitol v uvedeném pořadí:
 | **Krok 5** | [6. Ovládání motorů robota JoyCar](6-ovladani-motoru.md) | **Kriticky důležitá kapitola:** princip budiče PCA9633, bezpečný kód pro motory, prevence spálení můstku a náhradní řešení přes PCA9685. |
 | **Tipy (nepovinné)** | [7. Praktické tipy, mapy a vylepšení výbavy](7-tipy-vybaveni-a-mapy.md) | Magnetický USB kabel, tipy pro napájení, srolovatelná mapa na lino, hack I2C expandéru a rozšíření na 6 senzorů čáry. |
 
+> 🕘 Jak se návody měnily od prvního běhu kurzu (verze 1.0 – 2.5, včetně starších PDF verzí): **[Historie změn návodů](Historie.md)**.
+
 ---
 
 ## ⚠️ Důležitá pravidla pro práci v kurzu

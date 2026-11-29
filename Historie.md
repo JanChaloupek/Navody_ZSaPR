@@ -4,7 +4,7 @@ Tento dokument popisuje, jak se návody kurzu *Základy stavby a programování 
 
 Zdroje:
 
-- PDF návody z let 2025 (běh 2 a běh 3). Nejsou součástí repozitáře, leží v adresáři *OneDrive/Public/JoyCar/Návody* a jeho podadresáři *old* (seznam v [kapitole 6](#6-seznam-pdf-návodů)).
+- PDF návody z let 2025 (běh 2 a běh 3). Nejsou součástí repozitáře, jsou ke stažení v [adresáři na OneDrive](https://1drv.ms/f/c/c957b235b7cc93a4/IgCkk8y3NbJXIIDJAhMFAAAAAf2g51bWuw-674OoRuOrwy0?e=I4STaM) (seznam v [kapitole 6](#6-seznam-pdf-návodů)).
 - Git historie tohoto repozitáře ve všech větvích (43 commitů, 2025-12-15 – 2026-11-28).
 
 Návody úzce souvisejí se šablonou projektu [vsc_init_circuitPythonProject](https://github.com/JanChaloupek/vsc_init_circuitPythonProject). Její historie je v [docs/Historie.md](https://github.com/JanChaloupek/vsc_init_circuitPythonProject/blob/develop/docs/Historie.md). U každé verze návodů je uvedeno, ke které verzi šablony patří.
@@ -75,7 +75,7 @@ PDF 2025-02-24, PDF 2025-02-25. Druhé PDF má v záhlaví stále verzi 2025-02-
 - Šablona se poprvé stahuje z vlastního repozitáře [`JanChaloupek/vsc_init_circuitPythonProject`](https://github.com/JanChaloupek/vsc_init_circuitPythonProject) včetně `.gitignore`.
 - Klonování repozitáře kurzu `Global-Classes-CZE/robot-programming2` přes GitHub Desktop (případně Sourcetree nebo VS Code).
 - Delší popis GitLens (stačí edice Community) a GitHub Pull Requests. IntelliCode Completion je přejmenované na IntelliCode.
-- Konfigurace Run on Save je ke stažení na OneDrive, takže ji není nutné opisovat z PDF.
+- Konfigurace Run on Save je ke stažení na OneDrive ([`settings_json.txt`](https://1drv.ms/t/s!AqSTzLc1slfJlKVh0B3EIe8knkWjQg?e=yEqB4S)), takže ji není nutné opisovat z PDF. Stejný odkaz uvádějí i pozdější verze návodu 2 (1.2 až 1.5).
 
 ### 1.2 – 2025-02-25: tři samostatné návody
 
@@ -103,7 +103,7 @@ PDF 2025-12-01. Commit `24a73d5` (2025-12-15) přepsal tuto verzi do Markdownu j
 
 - Odebrané rozšíření *micro:bit Python*, přidané **PlantUML** (UML diagramy tříd).
 - Nový seznam doporučených rozšíření: **Output Colorizer**, GitHub Pull Requests, GitLens.
-- Obrázek `2025-12-01.png`: v `extraPaths` musí být `./lib` a `./lib_vsc_only`. Rozšíření CircuitPython tam dopisuje vlastní absolutní cesty.
+- Obrázek `v1.4_2025-12-01_obrazek extraPaths.png`: v `extraPaths` musí být `./lib` a `./lib_vsc_only`. Rozšíření CircuitPython tam dopisuje vlastní absolutní cesty.
 
 ### 1.5 – 2025-12-15 a 2025-12-16 (běh 3 od 2025-12-02)
 
@@ -188,21 +188,25 @@ Tato verze PDF je stále v adresáři *JoyCar/Návody* na OneDrive. Návod 3 tam
 
 ## 6. Seznam PDF návodů
 
-PDF návody nejsou součástí repozitáře. Leží v adresáři *OneDrive/Public/JoyCar/Návody* (aktuální verze) a jeho podadresáři *old* (starší verze). Verze 12-16 jsou v obou adresářích (bajtově shodné kopie).
+PDF návody nejsou součástí repozitáře. Jsou ke stažení v **[adresáři Návody na OneDrive](https://1drv.ms/f/c/c957b235b7cc93a4/IgCkk8y3NbJXIIDJAhMFAAAAAf2g51bWuw-674OoRuOrwy0?e=I4STaM)**: všechny soubory jsou v jednom adresáři a jméno začíná verzí a datem, takže se řadí chronologicky. Číslo za datem je číslo návodu (1, 2, 3); verze 1.0 a 1.1 byly jediný společný návod.
 
 | Verze | Soubor |
 |---|---|
-| 1.0 | `old/Instalace a nastavení Visual Studio Code pro použití s picoed - 2025-02-23.pdf` |
-| 1.0 | `old/Instalace a nastavení Visual Studio Code pro použití s picoed - 2025-02-23 (2).pdf` |
-| 1.1 | `old/Instalace a nastavení Visual Studio Code pro použití s picoed - 2025-02-24.pdf` |
-| 1.1 | `old/Instalace a nastavení Visual Studio Code pro použití s picoed - 2025-02-25.pdf` |
-| 1.2 | `old/1. Instalace a nastavení Visual Studio Code  - 2025-02-25.pdf` |
-| 1.2 | `old/2. Nastavení Visual Studio Code  pro použití s picoed - 2025-02-26.pdf` |
-| 1.2 | `3. Práce s GitHubem - 2025-02-25.pdf` |
-| 1.3 | `old/2. Nastavení Visual Studio Code pro použití s picoed - 2025-03-01.pdf` |
-| 1.3 | `old/2. Nastavení Visual Studio Code pro použití s picoed - 2025-03-11.pdf` |
-| 1.4 | `old/1. Instalace a nastavení Visual Studio Code  - 2025-12-01.pdf` |
-| 1.4 | `2025-12-01.png` (obrázek k `extraPaths`) |
-| 1.5 | `old/1. Instalace a nastavení Visual Studio Code  - 2025-12-15.pdf` |
-| 1.5 | `1. Instalace a nastavení Visual Studio Code  - 2025-12-16.pdf` (i v `old/`) |
-| 1.5 | `2. Nastavení Visual Studio Code pro použití s picoed - 2025-12-16.pdf` (i v `old/`) |
+| 1.0 | `v1.0_2025-02-23a_Instalace a nastaveni VS Code pro Pico-ed.pdf` |
+| 1.0 | `v1.0_2025-02-23b_Instalace a nastaveni VS Code pro Pico-ed.pdf` |
+| 1.1 | `v1.1_2025-02-24_Instalace a nastaveni VS Code pro Pico-ed.pdf` |
+| 1.1 | `v1.1_2025-02-25_Instalace a nastaveni VS Code pro Pico-ed.pdf` |
+| 1.2 | `v1.2_2025-02-25_1_Instalace a nastaveni VS Code.pdf` |
+| 1.2 | `v1.2_2025-02-25_3_Prace s GitHubem.pdf` |
+| 1.2 | `v1.2_2025-02-26_2_Nastaveni VS Code pro Pico-ed.pdf` |
+| 1.3 | `v1.3_2025-03-01_2_Nastaveni VS Code pro Pico-ed.pdf` |
+| 1.3 | `v1.3_2025-03-11_2_Nastaveni VS Code pro Pico-ed.pdf` |
+| 1.4 | `v1.4_2025-12-01_1_Instalace a nastaveni VS Code.pdf` |
+| 1.4 | `v1.4_2025-12-01_obrazek extraPaths.png` |
+| 1.5 | `v1.5_2025-12-15_1_Instalace a nastaveni VS Code.pdf` |
+| 1.5 | `v1.5_2025-12-16_1_Instalace a nastaveni VS Code.pdf` |
+| 1.5 | `v1.5_2025-12-16_2_Nastaveni VS Code pro Pico-ed.pdf` |
+
+Soubor `PRECTI-ME.txt` v adresáři upozorňuje, že jde o neaktuální verze, a odkazuje na tento repozitář.
+
+Konfigurace Run on Save, na kterou PDF verze 1.1 až 1.5 odkazují, není v adresáři *Návody*. Je to samostatný soubor [`settings_json.txt`](https://1drv.ms/t/s!AqSTzLc1slfJlKVh0B3EIe8knkWjQg?e=yEqB4S) v nadřazeném adresáři *JoyCar*. Naposledy byl změněný 2025-03-11, ve stejný den jako oprava uvozovky ve verzi 1.3.

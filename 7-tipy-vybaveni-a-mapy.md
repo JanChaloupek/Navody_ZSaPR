@@ -121,9 +121,8 @@ V této části najdete přehled vyzkoušených úprav:
 3. **Plexisklový držák baterie s rychloupínáním bez nářadí**
 4. **Dvouosý mechanismus pro ultrazvukový senzor (Pan-Tilt se dvěma servy)**
 5. **Znakový LCD displej přes I²C (zobrazování odometrie a křižovatek)**
-6. **Rozšíření hlavního konektoru JoyCaru pro 3pinové periferie**
-7. **Robustní motory s kovovou osou a integrovaným enkodérem**
-8. **Záchrana robota: Kompletní náhrada motorového H-můstku (PCA9685 + L298N)**
+6. **Robustní motory s kovovou osou a integrovaným enkodérem**
+7. **Záchrana robota: Kompletní náhrada motorového H-můstku (PCA9685 + L298N)**
 
 ---
 
@@ -181,7 +180,12 @@ Tyto 3 nepoužité piny expandéru jsou vyvedeny na dlouhý rozšiřující kone
 #### ⚡ Způsob B: Využití volných pinů EOUT – až 6 senzorů čáry i 2 senzory překážek!
 Díky volným pinům I2C expandéru nemusíte senzory překážek odpojovat. Můžete připojit **až 3 další senzory čáry** a provozovat všech 8 bitů expandéru současně:
 - Piny **`EOUT0`**, **`EOUT1`** a **`EOUT7`** na konektoru JoyCaru obsluhují signální vodiče (bity 0, 1 a 7).
-- K senzoru je však potřeba přivést také **zem (GND / černý vodič)** a **napájení (VCC / červený vodič)**.
+- K senzoru je však potřeba přivést také **zem (GND / černý vodič)** a **napájení (VCC / červený vodič)**. Jak to vyřešit, popisuje [kapitola 3.2](#32-postup-výroby-adaptérové-kostky-pro-přídavné-senzory-krok-za-krokem).
+
+| Původní senzory čáry v konektoru LINE TRK | Vývody senzoru čáry: G – U – S |
+| :---: | :---: |
+| <img src="images/senzory-cary-konektor-1.jpg" width="280" alt="Kabely senzorů čáry zapojené v konektoru LINE TRK (L, M, R)"> | <img src="images/senzory-cary-konektor-pinout.jpg" width="280" alt="Vývody senzoru čáry G, U a S"> |
+| *Tři původní senzory čáry zapojené v konektoru LINE TRK (L, M, R) na desce JoyCaru* | *Každý senzor má 3 vývody: G = zem, U = napájení, S = signál* |
 
 ---
 
@@ -257,9 +261,11 @@ Vyrobil jsem si kompaktní „kostku“ z běžné dvouřadé kolíkové lišty,
 | <img src="images/kostka-10-na-joycaru-volne.jpg" width="300" alt="10. Kostka položená na JoyCaru"> | <img src="images/kostka-11-zapojena-senzory.jpg" width="300" alt="11. Kostka zapojená s přídavnými senzory"> |
 
 #### 🔄 Další (prodloužená) verze kostky – připojení 3,3 V přímo jumpery
-V další vývojové variantě vznikla **prodloužená verze adaptérové kostky**:
-- **Přímé propojení 3,3 V jumpery:** Díky prodloužení lišty lze napájení 3,3 V propojit přímo pomocí jumperů, takže odpadá nutnost vést samostatný červený vodič na dálku přes celou desku.
-- **Příprava pro analogové senzory čáry:** Tato prodloužená kostka poskytuje více volných pozic s napájením a zemí, což je ideální pro připojení kabelů od dalších (např. analogových) senzorů čáry.
+Když na robota přibydou další periferie (přídavné senzory čáry, LCD displej, …), původní kostka přestane stačit. V další vývojové variantě proto vznikla **prodloužená verze adaptérové kostky**, která slouží jako rozváděcí lišta napájení a země pro celý robot:
+- **Přímé propojení 3,3 V jumpery:** Díky prodloužení lišty lze napájení 3,3 V propojit přímo pomocí jumperů, takže odpadá nutnost vést samostatný červený vodič na dálku přes celou desku. Krátký červený oblouk na fotce je jen propojka na samotné kostce: převádí 3,3 V přes místo, kde se kostka jumpery připojuje k zemi (GND) na konektoru JoyCaru.
+- **Více míst pro periferie:** Lišta poskytuje více volných pozic s napájením a zemí. Standardní 3pinové konektory (GND, VCC, signál) senzorů a dalších modulů se do ní zacvaknou přímo, bez dalších kablíků, což zjednodušuje kabeláž a zvyšuje spolehlivost za jízdy.
+- **Příprava pro analogové senzory čáry:** Volné pozice se hodí i pro kabely od dalších (např. analogových) senzorů čáry.
+- **Stále jen 3,3 V:** Stejně jako u první verze se pinu 5 V záměrně vyhýbá (viz varování výše).
 - *Zaznamenáno v diskuzním kanálu kurzu: „Senzory připojené k Joy-Car (až 6 senzorů čáry)“.*
 
 | Prodloužená verze kostky (čelní pohled) | Osazení na desce JoyCaru (pohled shora) |
@@ -318,28 +324,7 @@ Základní stavebnice JoyCar obsahuje držák pro jedno servo (pro natáčení u
 
 ---
 
-### 3.6 Rozšíření hlavního konektoru JoyCaru a evoluce periferií
-
-Když na robota přidáte přídavné senzory čáry i LCD displej, původní kolíková lišta JoyCaru přestane stačit pro pohodlné napájení.
-
-- **Účel vlastního rozšíření konektoru:**
-  - Poskytuje stabilní sběrnici napájení a země pro více periferních modulů.
-  - Umožňuje **přímé zacvaknutí standardních 3pinových servokonektorů** (GND, VCC, Signál) bez nutnosti bastlit kablíky.
-  - Zjednodušuje kabeláž a radikálně zvyšuje spolehlivost za jízdy.
-- **Konstrukce a připojení:**
-  - Rozšíření je přichyceno k hlavnímu konektoru JoyCaru pomocí jumperů, které přivádějí **3,3 V** a **GND**.
-  - **Bezpečnostní pravidlo 3,3 V:** Stejně jako u kostky senzorů byl záměrně obejit pin s 5 V. Pico:ed pracuje s 3,3V logikou a vyšší napětí na signálových vodičích by mohlo procesor poškodit.
-| Rozváděcí lišta napájení (čelní pohled) | Detail zapojení jumperů a 3,3V vodiče |
-| :---: | :---: |
-| <img src="images/kostka-prodlouzena-1.jpg" width="280" alt="Rozváděcí lišta napájení osazená na desce JoyCaru"> | <img src="images/kostka-prodlouzena-2.jpg" width="280" alt="Detail zapojení jumperů a přivedení 3,3 V"> |
-
-| Zapojení konektoru pro sledování čáry (LINE TRK) | Pinout rozšiřujícího konektoru desky (EOUT) |
-| :---: | :---: |
-| <img src="images/senzory-cary-konektor-1.jpg" width="280" alt="Připojení konektoru senzorů sledování čáry"> | <img src="images/senzory-cary-konektor-pinout.jpg" width="280" alt="Pinout rozšiřujícího konektoru s piny EOUT"> |
-
----
-
-### 3.7 Robustní motory s kovovou osou a integrovaným enkodérem
+### 3.6 Robustní motory s kovovou osou a integrovaným enkodérem
 
 Při experimentování s vyšší zátěží a přesnějším odměřováním ujeté dráhy vyvstala otázka vylepšení pohonu robota:
 
@@ -372,7 +357,7 @@ Motory mají shodné vnější rozměry i rozteč montážních bodů, takže by
 
 ---
 
-### 3.8 🔧 Záchrana robota: Kompletní náhrada motorového H-můstku (PCA9685 + L298N)
+### 3.7 🔧 Záchrana robota: Kompletní náhrada motorového H-můstku (PCA9685 + L298N)
 
 Co dělat, když na JoyCaru selže integrovaný H-můstek řízení motorů?  
 Oficiální reklamace a výměna základní desky přes R_D sice funguje, ale v průběhu kurzu může trvat i několik týdnů, během kterých by student zůstal bez funkčního robota.

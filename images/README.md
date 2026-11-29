@@ -71,7 +71,7 @@ Tato složka slouží pro ukládání obrázků, fotografií a schémat použit�
 - `lcd-displej-i2c-2.jpg` – Pohled na umístění LCD displeje na podvozku.
 - `lcd-displej-odometrie.jpg` – Displej zobrazující živé souřadnice odometrie (x, y, theta).
 - `senzory-cary-konektor-1.jpg` – Zapojení konektoru sledování čáry (LINE TRK) na desce JoyCaru.
-- `senzory-cary-konektor-pinout.jpg` – Pinout rozšiřujícího konektoru desky s vyznačenými piny EOUT.
+- `senzory-cary-konektor-pinout.jpg` – Vývody senzoru čáry SEN-KY033LT: G (zem), U (napájení), S (signál).
 - `motory-srovnani.jpg` – Srovnání původního motoru a nového motoru s enkodérem v podvozku.
 - `enkoder-kolecko-srovnani.jpg` – Srovnání původní a nové clonky enkodéru.
 - `motor-novy-enkoder-popis.png` – Schéma a pinout nového motoru DFRobot s kovovou osou a magnetickým enkodérem.

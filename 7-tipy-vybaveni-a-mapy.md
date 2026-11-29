@@ -298,7 +298,7 @@ Základní stavebnice JoyCar obsahuje držák pro jedno servo (pro natáčení u
 
 ### 3.5 Znakový LCD displej přes sběrnici I²C
 
-Čelní 5×5 LED matice desky Pico:ed je skvělá pro jednoduché ikony a rolování krátkých textů, ale pro detailní telemetrii za jízdy je výhodné připojit plnohodnotný znakový LCD displej (např. 16×2 nebo 20×4 znaků).
+Čelní LED matice desky Pico:ed (17×7 bodů, micro:bit má jen 5×5) je skvělá pro jednoduché ikony a rolování krátkých textů, ale pro detailní telemetrii za jízdy je výhodné připojit plnohodnotný znakový LCD displej (např. 16×2 nebo 20×4 znaků).
 
 - **Výhody připojení přes I²C:**
   - Využívá pouze **2 vodiče pro data (SDA a SCL)** na rozšiřujícím konektoru.

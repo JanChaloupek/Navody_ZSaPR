@@ -31,7 +31,7 @@ Tato složka slouží pro ukládání obrázků, fotografií a schémat použit�
 
 ##### 1. Základní výbava a mapy:
 - `magneticky-kabel.jpg` (nebo `.png`) – Detail zapojení magnetické koncovky v desce Pico:ed a přiblížení kabelu.
-- `mapa-tistena-1beh.jpg` – Velkoformátová mapa vytištěná podle předlohy maps.pdf (1. běh kurzu).
+- `mapa-a1-ovaly-a-krizovatky.jpg` – Vytištěné listy A1 podle maps.pdf (dva ovály a síť křižovatek) položené na vlastní mapě lektora z 1. běhu kurzu.
 - `mapa-linoleum-hotova.jpg` – Celkový pohled na rozloženou mapu s nalepenými dlaždicemi na linoleu (2. běh).
 - `mapa-linoleum-srolovana.jpg` – Fotografie srolované mapy pro snadné skladování a transport.
 - `mapa-lepeni-detail.jpg` – Detail sestavování a lepení oblouku ze segmentů (spasování rohových značek a čar).

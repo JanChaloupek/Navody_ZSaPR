@@ -54,16 +54,22 @@ Velmi oblíbený systém modulárních papírových dlaždic, které si můžete
 ---
 
 ### Možnost C: Oficiální předlohy map pro kurz (A1 / A3)
-Pro finální projekt a křižovatky máme k dispozici připravené PDF šablony pro velkoformátový tisk:
+Pro finální projekt a křižovatky máme k dispozici připravené PDF šablony pro velkoformátový tisk. Vznikly až pro 2. běh kurzu – v 1. běhu si každý vytvářel mapu sám.
 - 📂 **[Odkaz na stažení souborů map z OneDrive](https://1drv.ms/f/c/c957b235b7cc93a4/IgC6aauu_nNZQrMK8IJcA2njASdURRjqxCBx6xwbaK_lPdo?e=lDsPzl)**
-  - `maps.pdf` – obsahuje dva ovály pro jízdu po čáře a rozvržení křižovatek 3×4 pro náš projekt (formát A1, oficiální mapa z 1. běhu).
-  - `maps - split to A3.pdf` – stejná mapa rozdělená na formát A3 pro tisk v běžných copycentrech.
-  - `maps2.pdf` – dvě alternativní rozložení křižovatek (4×5 obdélníky a 3×4 čtverce) pro pokročilejší testování (předlohy pro 2. běh).
-  - `maps2 - split to A3.pdf` – verze maps2 rozdělená na listy A3.
+  - `1. maps.pdf` – dva listy A1 (oficiální mapa kurzu):
+    - **síť křižovatek** pro náš projekt: 4 svislé a 5 vodorovných čar (mezi nimi 3×4 obdélníková pole), tedy **20 křižovatek** – 6 křížových (+) uvnitř sítě, 10 tvaru T na okraji a 4 rohy;
+    - **dva ovály** pro jízdu po čáře.
+  - `2. maps - split to A3.pdf` – stejná mapa rozdělená na 8 listů A3 pro tisk v běžných copycentrech.
+  - `3. maps2.pdf` – dvě alternativní sítě křižovatek na listech A1 pro pokročilejší testování:
+    - 5 svislých a 5 vodorovných čar (4×4 obdélníková pole): **25 křižovatek** – 9 křížových, 12 tvaru T, 4 rohy;
+    - 4 svislé a 5 vodorovných čar se čtvercovými poli (3×4 pole): **20 křižovatek** – 6 křížových, 10 tvaru T, 4 rohy.
+  - `4. maps2 - split to A3.pdf` – verze maps2 rozdělená na 8 listů A3.
 
-<img src="images/mapa-tistena-1beh.jpg" width="380" alt="Reálná mapa vytištěná podle předlohy maps.pdf">
+> Při počítání křižovatek se počítají místa, kde se černé čáry potkávají, ne pole mezi nimi. Síť, která má 3×4 pole, má 4×5 čar, a tedy 20 křižovatek.
 
-*Ukázka velkoformátové mapy z 1. běhu kurzu sestavené podle předlohy `maps.pdf` (dva ovály a křižovatková síť 3×4).*
+<img src="images/mapa-a1-ovaly-a-krizovatky.jpg" width="380" alt="Listy A1 vytištěné podle předlohy maps.pdf položené na vlastní mapě z 1. běhu">
+
+*Vytištěné listy A1 podle `maps.pdf` (dva ovály a síť 4×5 čar s 20 křižovatkami, na fotce otočená na šířku), položené na vlastní mapě lektora z 1. běhu kurzu.*
 
 ---
 

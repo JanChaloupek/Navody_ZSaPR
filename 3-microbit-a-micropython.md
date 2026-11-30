@@ -75,6 +75,7 @@ Pokud nechcete přepínat mezi různými editory a chcete MicroPython používat
    - **Nahrát projekt** a **Konzole** jsou i ve spodním stavovém řádku (`MPY Upload`, `MPY REPL`).
    - Na rozdíl od CircuitPythonu MicroPython po nahrání program **sám nespustí** – po nahrání klikněte na **▶ Spustit main.py**.
    - Všechno ostatní (výpis souborů na desce, graf hodnot, diagnostika) je v terminálu: `.\mpy help` (Linux/macOS: `./mpy.sh help`). Podrobný popis najdete v souboru **`docs/MicroPython.md`** přímo v projektu.
+   - Výstupy `print()` bez zásahu do desky sleduje `.\mpy monitor`, živý graf čísel kreslí `.\mpy plot`. Oba ukládají do složky `data/` (graf tabulku `.csv`, monitor záznam `.txt`), `.\mpy excel` převede měření pro český Excel a `.\mpy plot --file=last` nakreslí poslední uložený soubor bez desky. Funguje to stejně jako u CircuitPythonu, viz [kapitola 2](2-nastaveni-picoed.md#jen-sledování-výstupů-a-graf-hodnot-cpy-monitor-cpy-plot) a soubor **`docs/Graf.md`**.
    - Každý příkaz vypisuje průběh po očíslovaných krocích. Když se něco nepovede, skončí řádkem `ERROR: v kroku N - …` s radou, co dělat (např. že port drží jiný program).
    - Obě technologie (MicroPython a CircuitPython) v projektu harmonicky koexistují – automatické ukládání `Run on Save` pro CircuitPython soubor `main.py` ignoruje, takže se můžete kdykoli bez kolize přepnout mezi psaním pro CircuitPython (`code.py`) a MicroPython (`main.py`).
 

@@ -170,6 +170,23 @@ REPL (Read-Eval-Print Loop) umožňuje sledovat textové výstupy `print()`, zpr
 > [!NOTE]
 > Sériový port může mít otevřený vždy jen **jeden program**. Pokud konzole hlásí, že port nelze otevřít, zavřete druhou konzoli (zástrčku v dolní liště, Serial Monitor, Thonny, Mu). Nahrávání po `Ctrl+S` a tlačítko **⬆ Nahrát projekt** sériový port nepoužívají, takže fungují i při otevřené konzoli.
 
+### Jen sledování výstupů a graf hodnot (`cpy monitor`, `cpy plot`)
+
+| Příkaz | Co dělá |
+|---|---|
+| **`.\cpy monitor`** | jen vypisuje, co program posílá přes `print()`, do desky nic neposílá (konec: `Ctrl+C`); `--restart` program nejdřív spustí znovu |
+| **`.\cpy plot`** | kreslí čísla z `print()` do živého grafu, např. `print(f"{t:.2f}, {pwm}, {rychlost:.3f}")`; jména hodnot do legendy pošle řádek `print("#plot: cas [s], PWM, rychlost [m/s]")` |
+
+Oba příkazy **všechno ukládají** do složky `data/` v projektu: graf měření jako tabulku `data/graf_<datum>_<čas>.csv` (čárka, desetinná tečka), monitor celý výstup jako text `data/monitor_<datum>_<čas>.txt`. Když robot spadne, chybová hláška tak v záznamu zůstane. Složka vznikne sama a na desku se nenahrává. Další možnosti:
+
+| Příkaz | Co dělá |
+|---|---|
+| `.\cpy plot --save=rozjezd` | uloží měření do `data/rozjezd.csv`; `--no-save` neukládá (u `monitor` stejně, jen `.txt`) |
+| `.\cpy plot --file=last` | znovu nakreslí poslední uložený soubor, deska není potřeba – měření grafu i záznam monitoru (z textu vezme jen řádky s čísly); `--file=data/rozjezd.csv` = vybraný soubor |
+| `.\cpy excel` | převede poslední měření pro český Excel (`…_excel.csv` se středníkem a desetinnou čárkou, otevře se dvojklikem) |
+
+Volby grafu (druhá osa Y, panely, závislost rychlosti na PWM), ukázková měření a příklad se simulovaným motorem kola popisuje soubor **`docs/Graf.md`** v projektu. Pro MicroPython jsou stejné příkazy `.\mpy monitor`, `.\mpy plot` a `.\mpy excel`.
+
 ---
 
 ## 7. 🛠️ Tip: Práce ve VS Code Workspace (více složek najednou)

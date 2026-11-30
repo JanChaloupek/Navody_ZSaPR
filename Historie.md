@@ -21,7 +21,7 @@ Návody úzce souvisejí se šablonou projektu [vsc_init_circuitPythonProject](h
 | **1.x** | běh 2 a běh 3 | PDF s „Verze: RRRR-MM-DD“ v záhlaví, nová minor verze = nové vydání PDF | 1.x (`copy.ps1`) |
 | **2.x** | po běhu 3 | Markdown v tomto repozitáři (větev `develop`) | 1.7 – 2.x (`deska.py`) |
 
-V gitu jsou tagem označené jen verze, které v gitu skutečně jsou: `v1.4` (první commit, větev `main`) a `v2.0` … `v2.5`. Ostatní verze 1.x existují jen jako PDF mimo repozitář.
+V gitu jsou tagem označené jen verze, které v gitu skutečně jsou: `v1.4` (první commit, větev `main`) a `v2.0` … `v2.6`. Ostatní verze 1.x existují jen jako PDF mimo repozitář.
 
 ## 2. Přehled
 
@@ -39,7 +39,8 @@ V gitu jsou tagem označené jen verze, které v gitu skutečně jsou: `v1.4` (p
 | 2.2 | 2026-11-25 | po běhu 3 | `871b2ac` – `076cb29` | nová kapitola 5: montáž a zapojení JoyCaru | – |
 | 2.3 | 2026-11-26 | po běhu 3 | `068c8dd` – `fdac43e` | návody podle `deska.py`: setup s `.venv`, panel, simulace a testy na PC, `select` | 2.0 – 2.3 |
 | 2.4 | 2026-11-27 | po běhu 3 | `ed7e07f` – `7d39704` | `python-minifier`, specifika micro:bitu, odkazy na manuály JoyCaru | 2.6 |
-| 2.5 | 2026-11-28 | po běhu 3 | od `1907722` (větev **`develop`**) | pravidla nahrávání `upload.toml`, `lib_cpy/`, `lib_mpy/`, historie změn | 2.7 – 2.9 |
+| 2.5 | 2026-11-28 | po běhu 3 | `1907722` – `b30b669` | pravidla nahrávání `upload.toml`, `lib_cpy/`, `lib_mpy/`, historie změn | 2.7 – 2.9 |
+| 2.6 | 2026-11-30 | po běhu 3 | od `2707204` (větev **`develop`**) | graf hodnot, monitor a ukládání do `data/`, opravy kapitoly 7 (mapy, displej, kostka) | 2.10 – 2.11 |
 
 ---
 
@@ -176,13 +177,24 @@ Tato verze PDF je stále v adresáři *JoyCar/Návody* na OneDrive. Návod 3 tam
 - `python-minifier` v instalaci, specifika micro:bitu (plochý souborový systém, zmenšování souborů).
 - Kapitola 5: odkaz na stránku manuálů výrobce Joy-IT. Český návod není od výrobce, je jen v materiálech kurzu.
 
-### 2.5 – 2026-11-28 (větev `develop`)
+### 2.5 – 2026-11-28
 
 - Nahrávání podle `.vscode/upload.toml` místo `.ignoreCopy`.
 - Knihovny `lib/`, `lib_cpy/`, `lib_mpy/` (`picoed_v2_lib` v `lib_mpy/`). Micro:bit nedostává knihovny ze složek.
 - Zamčený disk `CIRCUITPY`: nejdřív restart desky (sám, nebo `.\cpy reset --hard`), teprve pak odpojit napájení.
 - Kapitola 2: opravený popisek obrázku. Vlevo správné `code.py`, vpravo špatné `code` bez přípony.
 - Tento dokument s historií změn.
+
+### 2.6 – 2026-11-30 (větev `develop`)
+
+- Kapitola 2: nová část **Jen sledování výstupů a graf hodnot** – `cpy monitor`, `cpy plot`, ukládání do `data/` (měření grafu `.csv`, záznam monitoru `.txt`), `plot --file`, `cpy excel` (šablona 2.10 – 2.11). Kapitola 3: totéž pro MicroPython (`mpy monitor`, `mpy plot`, `mpy excel`).
+- Kapitola 7, mapy A1:
+  - správný počet křižovatek: síť 4×5 čar (3×4 pole) má 20 křižovatek, `maps2.pdf` 25 a 20;
+  - předlohy vznikly až pro 2. běh, v 1. běhu si každý dělal mapu sám;
+  - fotka přejmenovaná na `mapa-a1-ovaly-a-krizovatky.jpg` (listy A1 položené na vlastní mapě z 1. běhu).
+- Kapitola 7: LED matice Pico:ed má 17×7 bodů (5×5 má micro:bit).
+- Kapitola 7: prodloužená kostka popsaná jen v 3.2 (zrušená duplicitní 3.6), fotky konektorů senzorů přesunuté do 3.1 s opravenými popisky.
+- Odkazy na PDF návody a konfiguraci Run on Save na OneDrive (kapitola 6 tohoto dokumentu).
 
 ---
 

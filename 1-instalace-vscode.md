@@ -33,29 +33,28 @@ Hodí se při práci s Gitem a odevzdávání úkolů ([4. Práce s Git a GitHub
 
 ## 3. Získání výchozí struktury projektu
 
-Celá připravená struktura projektu je v repozitáři kurzu na GitHubu: programy `code.py` (CircuitPython) a `main.py` (MicroPython), knihovny v `lib/`, `lib_cpy/` a `lib_mpy/`, nástroje `cpy` a `mpy`, instalační skript a podrobné návody ve složce `docs/`. Přehled všech souborů najdete v souboru **`README.md`** projektu.
+Výchozí připravená struktura projektu je v repozitáři [vsc_init_circuitPythonProject](https://github.com/JanChaloupek/vsc_init_circuitPythonProject): programy `code.py` (CircuitPython) a `main.py` (MicroPython), knihovny v `lib/`, `lib_cpy/` a `lib_mpy/`, nástroje `cpy` a `mpy`, instalační skript a podrobné návody ve složce `docs/`. Přehled všech souborů najdete v souboru **`README.md`** projektu.
 
 ### Jak projekt získat do počítače:
 
 Máte k dispozici dvě cesty podle toho, zda již ovládáte Git, nebo chcete začít rychle bez něj:
 
-#### Varianta A: Přes Git (doporučený a profesionální postup)
+#### Varianta A: Přes Git
 Pokud již pracujete s Git a GitHubem (podrobný návod pro odevzdávání přes Pull Requesty najdete v [4. Práce s Git a GitHubem](4-prace-s-gitem.md)):
 1. Otevřete terminál (PowerShell / Bash) a přejděte do složky pro projekty (např. `cd C:\Projekty`).
-2. Naklonujte repozitář kurzu:
+2. Naklonujte výchozí šablonu projektu:
    ```bash
-   git clone https://github.com/Global-Classes-CZE/robot-programming3.git joyCarProjekt
+   git clone https://github.com/JanChaloupek/vsc_init_circuitPythonProject.git joyCarProjekt
    ```
-   *(Pokud již máte vytvořený svůj vlastní fork podle [4. Práce s Git a GitHubem](4-prace-s-gitem.md), naklonujte URL svého forku).*
-3. Klonovat lze také přímo z prostředí VS Code: stiskněte zkratku `Ctrl+Shift+P`, vyberte **Git: Clone**, vložte adresu repozitáře a vyberte složku na disku.
+3. Klonovat lze také přímo z prostředí VS Code: stiskněte zkratku `Ctrl+Shift+P`, vyberte **Git: Clone**, vložte adresu šablony a vyberte složku na disku.
 
-#### Varianta B: Ruční stažení ZIP archivu z GitHubu (pro úplné začátečníky)
-Pokud zatím Git neovládáte a chcete si nejprve osahat hardware a psaní kódu:
-1. Otevřete v prohlížeči oficiální repozitář kurzu na GitHubu (např. [github.com/Global-Classes-CZE/robot-programming3](https://github.com/Global-Classes-CZE/robot-programming3)).
-2. V pravé horní části klikněte na zelené tlačítko **`<> Code`**.
-3. V rozbalené nabídce zvolte položku **`Download ZIP`**.
-4. Stažený soubor ZIP rozbalte na svůj disk (např. do složky `joyCarProjekt`).
-5. K nastavení Gitu a odevzdávání úkolů přes Pull Requesty se můžete vrátit kdykoliv později podle [4. Práce s Git a GitHubem](4-prace-s-gitem.md).
+#### Varianta B: Přímé stažení ZIP archivu (bez Gitu)
+Pokud zatím Git neovládáte, můžete si stáhnout výchozí šablonu přímo z [repozitáře vsc_init_circuitPythonProject](https://github.com/JanChaloupek/vsc_init_circuitPythonProject):
+1. V pravé horní části klikněte na zelené tlačítko **`<> Code`**.
+2. V rozbalené nabídce zvolte položku **`Download ZIP`**.
+3. Stažený soubor ZIP rozbalte na svůj disk (např. do složky `joyCarProjekt`).
+
+> Tato šablona slouží jako výchozí struktura pro práci. Odevzdávání úkolů přes Pull Requesty vyžaduje samostatný repozitář kurzu; až bude dostupný, postupujte podle [4. Práce s Git a GitHubem](4-prace-s-gitem.md).
 
 ---
 
